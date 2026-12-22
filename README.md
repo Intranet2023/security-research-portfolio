@@ -22,6 +22,8 @@ These are narrow descriptions of the vendor's already public fixes. They are not
 
 I also close leads when the boundary holds, the behavior is intended, or a public issue already covers the same root cause. Those negative results prevent duplicate or inflated reports.
 
+One [bounded SFTPGo 2.8.0 review](reviews/sftpgo-2.8.0-virtual-folders.md) shows a closed lead and its limits.
+
 ## Disclosure status
 
 The local research register contains additional reports, fix retests, duplicate decisions, and ongoing investigations. I will add a case study only when the vendor or program's disclosure rules allow it, the affected and fixed versions are checked, and the final text is reviewed. Private tickets, correspondence, proof packages, credentials, and unreleased reproduction steps are excluded from this repository.
