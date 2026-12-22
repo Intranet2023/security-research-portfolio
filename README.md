@@ -8,6 +8,7 @@ I investigate security boundaries in open-source software, WordPress plugins, em
 | --- | --- | --- |
 | [Koko Analytics](https://wordpress.org/plugins/koko-analytics/) | The 2.6.0 changelog credits Devin McLaughlin (n0de1918) for responsible disclosure. | Reported a private-post title/link exposure in the optional public dashboard. Rechecked the reported path in 2.6.0 with synthetic private and public posts. |
 | [Live Copy Paste for Elementor](https://wordpress.org/plugins/live-copy-paste/) | The 1.5.15 changelog credits Devin McLaughlin for a security fix. | Reported that a visitor could receive content from a password-protected page through the plugin's Magic Copy feature. Rechecked the reported path after the fix with guest and authorized controls. |
+| [Stream](cases/stream-4.5.2-comment-attribution.md) | [XWP’s 4.5.2 changelog](https://github.com/xwp/stream/blob/master/changelog.md#452---december-22-2026) credits Devin McLaughlin (n0de1918) for the fix. | Reported that a guest comment could be attributed to a registered user in Stream’s audit log; retested the released fix with guest and assigned-user controls. |
 
 These are narrow descriptions of the vendor's already public fixes. They are not claims of a new CVE, an unrestricted exploit, or a full audit of either product. More research is in coordinated disclosure and is not listed here yet.
 
